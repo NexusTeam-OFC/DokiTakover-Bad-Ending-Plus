@@ -21,7 +21,7 @@ Bad Ending Plus is a story-driven FNF mod focused on:
 - Meta elements
 
 Current version: v2.2.3
-Coming version: v2.2.4
+Coming version: v3.0.0
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
