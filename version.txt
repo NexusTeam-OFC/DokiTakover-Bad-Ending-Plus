@@ -1,1 +1,1 @@
-Latest Build= v3.0.1
+Latest Build= v3.0.0
